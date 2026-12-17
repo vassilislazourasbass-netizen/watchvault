@@ -130,7 +130,9 @@ p { margin: 0; }
 .side-foot { padding: 10px; border-top: 1px solid var(--hairline); display: flex; flex-direction: column; gap: 6px; }
 .sync-line { font-size: 11px; color: var(--faint); padding: 0 8px; }
 .signout-slot { padding: 4px 8px; min-height: 32px; }
-.signout-slot .apple-auth-button { width: 100% !important; height: 34px !important; border-radius: 7px !important; }
+.signout-slot .apple-auth-button { width: 100% !important; height: 32px !important; border-radius: 7px !important; background: transparent !important; border-color: var(--gold-hairline) !important; }
+.signout-slot .apple-auth-button:hover { background: rgba(var(--ink-rgb), 0.06) !important; }
+.signout-slot .apple-auth-button-text { fill: var(--muted) !important; transform: scale(0.7); transform-origin: 0 0; }
 
 .topbar { display: none; }
 .main { min-width: 0; }
