@@ -100,7 +100,7 @@ p { margin: 0; }
 .signin .card { width: 100%; max-width: 420px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
 .signin h1 { font-family: var(--serif); font-size: clamp(32px, 6vw, 44px); line-height: 1.1; }
 .signin .lede { color: var(--muted); line-height: 1.5; }
-.signin .apple-button { margin-top: 12px; min-height: 52px; width: 100%; display: flex; align-items: center; justify-content: center; }
+.signin .apple-button { margin-top: 12px; min-height: 52px; width: 100%; display: flex; align-items: center; justify-content: center; text-align: left; }
 .signin .notes { width: 100%; margin-top: 12px; padding-top: 20px; border-top: 1px solid var(--hairline); display: flex; flex-direction: column; gap: 12px; text-align: left; font-size: 14px; color: var(--muted); }
 .signin .notes div { display: flex; gap: 12px; align-items: flex-start; }
 .signin .notes svg { flex: none; margin-top: 2px; }
@@ -110,7 +110,7 @@ p { margin: 0; }
 /* MARK: App shell */
 .shell { display: grid; grid-template-columns: var(--sidebar) 1fr; min-height: 100vh; }
 .sidebar {
-  position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column;
+  position: sticky; top: 0; height: 100vh; height: 100dvh; overflow-y: auto; display: flex; flex-direction: column;
   background: color-mix(in srgb, var(--panel) 55%, transparent); border-right: 1px solid var(--hairline);
 }
 .sidebar .wordmark { font-family: var(--serif); font-size: 17px; padding: 18px 18px 14px; }
@@ -130,6 +130,7 @@ p { margin: 0; }
 .side-foot { padding: 10px; border-top: 1px solid var(--hairline); display: flex; flex-direction: column; gap: 6px; }
 .sync-line { font-size: 11px; color: var(--faint); padding: 0 8px; }
 .signout-slot { padding: 4px 8px; min-height: 32px; }
+.signout-slot .apple-auth-button { width: 100% !important; height: 34px !important; border-radius: 7px !important; }
 
 .topbar { display: none; }
 .main { min-width: 0; }
