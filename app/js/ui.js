@@ -24,6 +24,9 @@ export function saveSettings(changes) {
 export function applyTheme() {
   document.documentElement.dataset.theme = THEMES[settings.theme] ? settings.theme : 'graphite';
   document.documentElement.dataset.appearance = settings.appearance === 'light' ? 'light' : 'dark';
+  // Safari's toolbar and the iPhone status area take this colour, so keep it matching the theme.
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#0E0E0F';
 }
 
 // MARK: Formatting
